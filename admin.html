@@ -1,41 +1,37 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>لوحة إدارة طلبات إعادة الإدماج</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="admin-page">
-  <header class="admin-header">
+<body>
+  <div class="topbar">
     <div class="brand">
-      <img src="assets/univ-ghardaia.svg" alt="شعار جامعة غرداية" class="logo" />
-      <div><strong>لوحة إدارة طلبات إعادة الإدماج</strong><span>كلية العلوم والتكنولوجيا - جامعة غرداية</span></div>
+      <img src="assets/logo-fst-ghardaia.png" alt="شعار الكلية">
+      <div><p>كلية العلوم والتكنولوجيا</p><h1>لوحة إدارة طلبات إعادة الإدماج</h1></div>
     </div>
-    <a class="mini-link primary" href="index.html">العودة للمنصة</a>
-  </header>
-
+    <a class="admin-link" href="index.html">واجهة الطالب</a>
+  </div>
   <main class="admin-main">
     <section class="stats">
-      <div class="stat"><span id="totalCount">0</span><strong>إجمالي الطلبات</strong></div>
-      <div class="stat"><span id="abandonCount">0</span><strong>تخلي عن التكوين</strong></div>
-      <div class="stat"><span id="excludedCount">0</span><strong>إقصاء بسبب التخلي</strong></div>
-      <div class="stat"><span id="todayCount">0</span><strong>طلبات اليوم</strong></div>
+      <div><span id="totalCount">0</span><p>إجمالي الطلبات</p></div>
+      <div><span id="todayCount">0</span><p>طلبات اليوم</p></div>
+      <div><span id="closedStatus">مفتوحة</span><p>حالة المنصة</p></div>
     </section>
-
-    <section class="panel">
-      <div class="panel-head">
-        <h1>قائمة الطلبات</h1>
-        <div class="tools">
-          <input id="searchInput" type="search" placeholder="بحث بالاسم، اللقب، رقم التسجيل..." />
-          <button class="btn primary" id="exportCsv">تصدير CSV</button>
-          <button class="btn ghost danger" id="clearData">مسح البيانات المحلية</button>
-        </div>
+    <section class="table-card">
+      <div class="table-actions">
+        <input id="searchInput" type="search" placeholder="بحث باسم الطالب أو رقم التسجيل">
+        <button id="exportCsv">تصدير CSV</button>
+        <button id="clearData">مسح البيانات المحلية</button>
       </div>
-      <div class="table-wrap">
-        <table id="requestsTable">
-          <thead><tr><th>رقم الوصل</th><th>الطالب</th><th>رقم التسجيل</th><th>القسم</th><th>المستوى</th><th>الحالة</th><th>التاريخ</th><th>الوثائق</th></tr></thead>
-          <tbody></tbody>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th>رقم الوصل</th><th>الاسم واللقب</th><th>رقم التسجيل</th><th>القسم</th><th>المستوى</th><th>نوع الطلب</th><th>التاريخ</th></tr></thead>
+          <tbody id="requestsTable"></tbody>
         </table>
       </div>
     </section>

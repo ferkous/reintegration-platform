@@ -1,171 +1,143 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>منصة طلبات إعادة الإدماج | كلية العلوم والتكنولوجيا - جامعة غرداية</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>منصة طلبات إعادة الإدماج - كلية العلوم والتكنولوجيا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="top-ribbon"></div>
+  <div class="topbar">
+    <div class="brand">
+      <img src="assets/logo-fst-ghardaia.png" alt="شعار كلية العلوم والتكنولوجيا - جامعة غرداية">
+      <div>
+        <p>الجمهورية الجزائرية الديمقراطية الشعبية</p>
+        <h1>جامعة غرداية - كلية العلوم والتكنولوجيا</h1>
+      </div>
+    </div>
+    <a class="admin-link" href="admin.html">لوحة الإدارة</a>
+  </div>
+
   <header class="hero">
-    <nav class="nav">
-      <div class="brand">
-        <img src="assets/univ-ghardaia.svg" alt="شعار جامعة غرداية" class="logo" />
-        <div>
-          <strong>جامعة غرداية</strong>
-          <span>كلية العلوم والتكنولوجيا</span>
-        </div>
+    <div class="hero-content">
+      <span class="badge">السنة الجامعية 2025-2026</span>
+      <h2>منصة استقبال طلبات إعادة الإدماج</h2>
+      <p>لفائدة الطلبة المتخلين عن التكوين أو المقصيين بسبب التخلي عن التكوين، وفق أحكام المواد 24 و25 و26.</p>
+      <div class="deadline-card">
+        <span>آخر أجل لإيداع الطلبات</span>
+        <strong>10 جويلية 2026 - 23:59</strong>
+        <small id="countdown">يتم حساب المدة المتبقية...</small>
       </div>
-      <div class="nav-actions">
-        <a class="mini-link" href="admin.html">لوحة الإدارة</a>
-        <a class="mini-link primary" href="#form-section">تقديم طلب</a>
+      <div class="hero-actions">
+        <a href="#requestForm" class="btn primary">تقديم طلب الآن</a>
+        <a href="#legal" class="btn secondary">الإطار القانوني</a>
       </div>
-    </nav>
-
-    <section class="hero-grid">
-      <div class="hero-copy">
-        <span class="badge">السنة الجامعية 2025 - 2026</span>
-        <h1>منصة استقبال طلبات إعادة الإدماج</h1>
-        <p>
-          لفائدة الطلبة المتخلين عن التكوين أو المقصيين بسبب التخلي عن التكوين،
-          وفق أحكام المواد 24 و25 و26 من القرار المنظم لمسار الطالب الجامعي.
-        </p>
-        <div class="deadline-card">
-          <span>آخر أجل لإيداع الطلبات</span>
-          <strong>10 جويلية 2026</strong>
-          <small>على الساعة 23:59</small>
-        </div>
-        <div id="countdown" class="countdown" aria-label="العد التنازلي"></div>
-      </div>
-
-      <aside class="law-card">
-        <h2>تنبيه تنظيمي</h2>
-        <ul>
-          <li>تودع الطلبات حصريًا عبر المنصة الإلكترونية.</li>
-          <li>لا تدرس إلا الملفات الكاملة والمرفقة بالوثائق التبريرية.</li>
-          <li>استلام الطلب لا يعني القبول النهائي.</li>
-          <li>تمنح رخصة واحدة فقط لإعادة الإدماج خلال المسار.</li>
-        </ul>
-      </aside>
-    </section>
+    </div>
+    <div class="hero-logo">
+      <img src="assets/logo-fst-ghardaia.png" alt="شعار الكلية">
+    </div>
   </header>
 
   <main>
-    <section class="cards-row">
-      <article class="info-card"><span>01</span><h3>املأ المعلومات</h3><p>أدخل بياناتك الشخصية والبيداغوجية بدقة.</p></article>
-      <article class="info-card"><span>02</span><h3>ارفع التبريرات</h3><p>أرفق شهادة التسجيل والوثائق التي تبرر الانقطاع.</p></article>
-      <article class="info-card"><span>03</span><h3>احتفظ بالوصل</h3><p>بعد الإرسال تحصل على رقم وصل للمتابعة.</p></article>
+    <section id="legal" class="cards-section">
+      <h3>الإطار التنظيمي المختصر</h3>
+      <div class="cards">
+        <article>
+          <span>المادة 24</span>
+          <p>يعلن رئيس القسم وضعية التخلي عن التكوين إذا لم يحضر الطالب أي تعليم منظم خلال سداسي من السنة الجامعية.</p>
+        </article>
+        <article>
+          <span>المادة 25</span>
+          <p>ترسل قائمة الطلبة الذين تخلوا عن تكوينهم إلى مديرية الخدمات الجامعية المعنية، وتلغى الاستفادة من الخدمات الجامعية.</p>
+        </article>
+        <article>
+          <span>المادة 26</span>
+          <p>يمكن للطالب تقديم طلب إعادة الإدماج مرفقًا بالمبررات الضرورية، وتمنح رخصة واحدة فقط خلال المسار.</p>
+        </article>
+      </div>
     </section>
 
-    <section id="form-section" class="form-section">
-      <div class="section-head">
-        <span class="badge light">استمارة إلكترونية</span>
-        <h2>طلب إعادة الإدماج</h2>
-        <p>يرجى ملء جميع الخانات الإجبارية بعناية. يمكن حفظ نسخة من الوصل بعد الإرسال.</p>
+    <section class="form-wrap" id="requestForm">
+      <div class="form-header">
+        <h3>استمارة طلب إعادة الإدماج</h3>
+        <p>يرجى إدخال المعلومات بدقة وإرفاق الوثائق التبريرية. استلام الطلب لا يعني قبوله النهائي.</p>
       </div>
 
-      <form id="reintegrationForm" class="smart-form">
-        <fieldset>
-          <legend>المعلومات الشخصية</legend>
-          <div class="grid-2">
-            <label>الاسم <input required name="firstName" type="text" placeholder="مثال: محمد" /></label>
-            <label>اللقب <input required name="lastName" type="text" placeholder="مثال: بن أحمد" /></label>
-            <label>تاريخ الميلاد <input required name="birthDate" type="date" /></label>
-            <label>رقم التسجيل الجامعي <input required name="matricule" type="text" /></label>
-            <label>رقم بطاقة التعريف الوطنية <input required name="nin" type="text" /></label>
-            <label>رقم الهاتف <input required name="phone" type="tel" /></label>
-            <label class="span-2">البريد الإلكتروني <input required name="email" type="email" placeholder="example@email.com" /></label>
-          </div>
-        </fieldset>
+      <form id="reintegrationForm">
+        <div class="grid">
+          <label>الاسم <input required name="firstName" type="text" placeholder="مثال: محمد"></label>
+          <label>اللقب <input required name="lastName" type="text" placeholder="مثال: بن علي"></label>
+          <label>رقم التسجيل <input required name="studentId" type="text" placeholder="رقم التسجيل الجامعي"></label>
+          <label>تاريخ الميلاد <input required name="birthDate" type="date"></label>
+          <label>رقم الهاتف <input required name="phone" type="tel" placeholder="05xxxxxxxx"></label>
+          <label>البريد الإلكتروني <input required name="email" type="email" placeholder="example@email.com"></label>
+          <label>القسم
+            <select required name="department">
+              <option value="">اختر القسم</option>
+              <option>قسم التعليم المشترك في العلوم والتكنولوجيا</option>
+              <option>قسم الآلية والكهروميكانيك</option>
+              <option>قسم هندسة الطرائق</option>
+              <option>قسم الهندسة المدنية والري</option>
+              <option>قسم الرياضيات والإعلام الآلي</option>
+            </select>
+          </label>
+          <label>التخصص <input required name="speciality" type="text" placeholder="التخصص"></label>
+          <label>المستوى الأخير
+            <select required name="level">
+              <option value="">اختر المستوى</option>
+              <option>ليسانس 1</option><option>ليسانس 2</option><option>ليسانس 3</option>
+              <option>ماستر 1</option><option>ماستر 2</option>
+            </select>
+          </label>
+          <label>السنة الجامعية التي وقع فيها التخلي <input required name="dropYear" type="text" placeholder="مثال: 2025-2026"></label>
+          <label>نوع الطلب
+            <select required name="requestType">
+              <option value="">اختر الحالة</option>
+              <option>طالب متخل عن التكوين</option>
+              <option>طالب مقصى بسبب التخلي عن التكوين</option>
+            </select>
+          </label>
+          <label>هل سبق لك الاستفادة من إعادة الإدماج؟
+            <select required name="previousReintegration">
+              <option value="">اختر الإجابة</option>
+              <option>لا</option>
+              <option>نعم</option>
+            </select>
+          </label>
+        </div>
 
-        <fieldset>
-          <legend>المعلومات البيداغوجية</legend>
-          <div class="grid-2">
-            <label>القسم
-              <select required name="department">
-                <option value="">اختر القسم</option>
-                <option>قسم الآلية والكهروميكانيك</option>
-                <option>قسم هندسة الطرائق</option>
-                <option>قسم الهندسة المدنية</option>
-                <option>قسم الرياضيات والإعلام الآلي</option>
-                <option>قسم التعليم المشترك في العلوم والتكنولوجيا</option>
-              </select>
-            </label>
-            <label>التخصص <input required name="speciality" type="text" placeholder="مثال: آلية" /></label>
-            <label>المستوى الأخير
-              <select required name="level">
-                <option value="">اختر المستوى</option>
-                <option>L1</option><option>L2</option><option>L3</option><option>M1</option><option>M2</option>
-              </select>
-            </label>
-            <label>آخر سنة جامعية مسجل بها <input required name="lastYear" type="text" placeholder="مثال: 2024-2025" /></label>
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>موضوع الطلب</legend>
-          <div class="grid-2">
-            <label>سبب الطلب
-              <select required name="requestType">
-                <option value="">اختر الحالة</option>
-                <option>تخلي عن التكوين</option>
-                <option>إقصاء بسبب التخلي عن التكوين</option>
-              </select>
-            </label>
-            <label>هل سبق لك الاستفادة من إعادة الإدماج؟
-              <select required name="previousReintegration" id="previousReintegration">
-                <option value="">اختر</option>
-                <option>لا</option>
-                <option>نعم</option>
-              </select>
-            </label>
-            <label class="span-2 hidden" id="previousYearWrap">سنة الاستفادة السابقة <input name="previousYear" type="text" placeholder="مثال: 2023-2024" /></label>
-            <label class="span-2">أسباب التخلي أو الإقصاء <textarea required name="reasons" rows="4" placeholder="اشرح الأسباب باختصار ووضوح"></textarea></label>
-            <label class="span-2">مبررات طلب إعادة الإدماج <textarea required name="justification" rows="4" placeholder="اذكر المبررات والوثائق الداعمة"></textarea></label>
-          </div>
-        </fieldset>
-
-        <fieldset>
-          <legend>الوثائق المرفقة</legend>
-          <p class="hint">في نسخة GitHub Pages لا يتم رفع الملفات مباشرة إلى الخادم. يمكنكم وضع رابط Google Drive للوثائق، أو ربط المنصة لاحقًا بـ Google Apps Script.</p>
-          <div class="grid-2">
-            <label class="span-2">رابط ملف الوثائق في Google Drive <input name="docsLink" type="url" placeholder="https://drive.google.com/..." /></label>
-          </div>
-        </fieldset>
-
-        <label class="check">
-          <input required type="checkbox" name="declaration" />
-          <span>أصرح بأن جميع المعلومات المقدمة صحيحة وأتحمل مسؤولية أي تصريح غير صحيح.</span>
+        <label class="full">أسباب التخلي عن التكوين
+          <textarea required name="reasons" rows="5" placeholder="اشرح بإيجاز الأسباب التي أدت إلى التخلي عن الدراسة"></textarea>
+        </label>
+        <label class="full">المبررات والوثائق المتوفرة
+          <textarea required name="justifications" rows="4" placeholder="اذكر الوثائق التي سترفقها أو الروابط التي تثبت المبررات"></textarea>
         </label>
 
-        <div class="form-actions">
-          <button type="submit" class="btn primary">إرسال الطلب</button>
-          <button type="reset" class="btn ghost">مسح الاستمارة</button>
+        <div class="notice">
+          <strong>تنبيه بخصوص الوثائق:</strong>
+          في نسخة GitHub Pages يتم رفع الوثائق عبر رابط Google Drive/Google Form مخصص أو تسليمها للكلية حسب الإعلان. يمكن إدراج رابط ملف Drive في خانة المبررات.
         </div>
+
+        <label class="check"><input required type="checkbox" name="declaration"> أصرح أن جميع المعلومات المقدمة صحيحة وأتحمل مسؤولية أي تصريح غير صحيح.</label>
+        <button class="submit" type="submit">إرسال الطلب والحصول على رقم الوصل</button>
       </form>
+
+      <div id="successBox" class="success hidden">
+        <h3>تم تسجيل الطلب بنجاح</h3>
+        <p>رقم الوصل الخاص بك:</p>
+        <strong id="receiptNumber"></strong>
+        <button onclick="window.print()">طباعة الوصل</button>
+      </div>
     </section>
   </main>
 
-  <div id="receiptModal" class="modal" hidden>
-    <div class="modal-card">
-      <button class="close" id="closeModal" type="button">×</button>
-      <img src="assets/success.svg" alt="تم" class="success-icon" />
-      <h2>تم استلام طلبكم بنجاح</h2>
-      <p>احتفظ برقم الوصل التالي لاستعماله عند الحاجة.</p>
-      <div class="receipt" id="receiptBox"></div>
-      <div class="form-actions center">
-        <button class="btn primary" onclick="window.print()">طباعة الوصل</button>
-        <a class="btn ghost" href="admin.html">الذهاب إلى لوحة الإدارة</a>
-      </div>
-    </div>
-  </div>
-
   <footer>
-    <strong>كلية العلوم والتكنولوجيا - جامعة غرداية</strong>
-    <span>منصة إلكترونية لاستقبال طلبات إعادة الإدماج</span>
+    <img src="assets/logo-fst-ghardaia.png" alt="شعار الكلية">
+    <p>كلية العلوم والتكنولوجيا - جامعة غرداية © 2026</p>
   </footer>
-
   <script src="script.js"></script>
 </body>
 </html>
